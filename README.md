@@ -1,6 +1,18 @@
-# ViT Papa ampliado | Levantamiento de observaciones
+﻿# ViT Papa ampliado | Levantamiento de observaciones
 
 **Punto de partida:** el ZIP original se conserva íntegro en `original/`. Esta ejecución local sí produjo métricas nuevas: ViT P0 de hojas obtuvo 100% en el test público de 314 imágenes para tres semillas; el clasificador general AgML obtuvo accuracy 87.8% y F1 macro 87.0%. Son resultados de datos públicos, no validación de campo. El cuadernillo ejecutado documenta las métricas, curvas, matrices de confusión y límites.
+
+## Descargar el repositorio completo desde GitHub
+Este repositorio guarda las imágenes y los pesos grandes con Git LFS. Instala Git LFS antes de clonar; después ejecuta:
+
+```powershell
+git lfs install
+git clone https://github.com/enriquehuamanisi92/proyecto_identificacion_papa.git
+cd proyecto_identificacion_papa
+git lfs pull
+```
+
+Sin Git LFS, GitHub entrega archivos de referencia en lugar de las imágenes y los pesos.
 
 ## 1. Ejecutar localmente en Windows / VS Code
 1. Descomprimir el ZIP y abrir la carpeta `ViT_Papa_VSCode` en VS Code.
@@ -18,7 +30,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe descargar.py
 ```
-Las dependencias se resuelven juntas en un entorno aislado; no se fijan fsspec/gcsfs de Colab. El ZIP no trae los datasets descargados: se descargan a la primera ejecución. Esta versión no tiene fotografías propias. Los resultados de esta ejecución están en `resultados/` y embebidos en `ViT_Papa_VSCode.ipynb`; si mueve el proyecto, reconstruya el manifiesto porque contiene rutas absolutas.
+Las dependencias se resuelven juntas en un entorno aislado; no se fijan fsspec/gcsfs de Colab. El ZIP de distribución local no trae los datasets descargados: se descargan a la primera ejecución. Esta versión no tiene fotografías propias. Los resultados de esta ejecución están en `resultados/` y embebidos en `ViT_Papa_VSCode.ipynb`; si mueve el proyecto, reconstruya el manifiesto porque contiene rutas absolutas.
 
 ## 2. Etiquetas y alcance
 
@@ -70,7 +82,7 @@ python entrenar.py --tarea hojas --scope ampliado --experimento E3 --seed 42
 python entrenar.py --tarea hojas --scope ampliado --experimento E4 --seed 42
 python resumen.py
 ```
-Cada ejecución guarda pesos, procesador, manifiestos de cada partición, historial, métricas, predicciones y matriz de confusión. No se incluyen pesos descargados o entrenados. El batch por defecto es 16 (reducir si falta memoria); el original usó 32. Se conserva checkpoint ViT-Base, ajuste completo, pérdida ponderada, AdamW, learning rate 2e-5 y 4 épocas. La nueva partición y preprocesamiento no son una réplica exacta del código histórico. No se han ejecutado entrenamientos ViT en esta entrega.
+Cada ejecución guarda pesos, procesador, manifiestos de cada partición, historial, métricas, predicciones y matriz de confusión. Esta publicación incluye los pesos de los cuatro modelos P0 guardados en `resultados/`; los pesos de futuras ejecuciones se guardan localmente. El batch por defecto es 16 (reducir si falta memoria); el original usó 32. Se conserva checkpoint ViT-Base, ajuste completo, pérdida ponderada, AdamW, learning rate 2e-5 y 4 épocas. La nueva partición y preprocesamiento no son una réplica exacta del código histórico. No se han ejecutado entrenamientos ViT en esta entrega.
 
 ## 7. Fuentes
 - Kaggle original: https://www.kaggle.com/datasets/faysalmiah1721758/potato-dataset
@@ -79,3 +91,4 @@ Cada ejecución guarda pesos, procesador, manifiestos de cada partición, histor
 - AgML: https://huggingface.co/datasets/Project-AgML/potato_leaf_disease_classification
 - IP102 (exploratorio): https://github.com/xpwu95/IP102
 - Checkpoint: https://huggingface.co/google/vit-base-patch16-224-in21k
+

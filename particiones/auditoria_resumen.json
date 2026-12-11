@@ -1,0 +1,195 @@
+{
+  "fecha_ejecucion": "2026-12-11",
+  "semilla": 42,
+  "registros_agml_total": 3076,
+  "registros_agml_aprobados": 3037,
+  "registros_agml_rechazados": 39,
+  "pares_pixel_exactos_etiqueta_conflictiva": 6,
+  "filas_excluidas_por_conflicto": 12,
+  "pares_cercanos_revisados": 27,
+  "candidatos_dhash_entre_particiones_finales": 0,
+  "imagenes_unicas_en_manifiesto": 5142,
+  "conteos": [
+    {
+      "tarea": "agentes",
+      "clase": "bacteria_general",
+      "split": "test",
+      "n": 91
+    },
+    {
+      "tarea": "agentes",
+      "clase": "bacteria_general",
+      "split": "train",
+      "n": 394
+    },
+    {
+      "tarea": "agentes",
+      "clase": "bacteria_general",
+      "split": "val",
+      "n": 82
+    },
+    {
+      "tarea": "agentes",
+      "clase": "fitofthora_general",
+      "split": "test",
+      "n": 50
+    },
+    {
+      "tarea": "agentes",
+      "clase": "fitofthora_general",
+      "split": "train",
+      "n": 211
+    },
+    {
+      "tarea": "agentes",
+      "clase": "fitofthora_general",
+      "split": "val",
+      "n": 46
+    },
+    {
+      "tarea": "agentes",
+      "clase": "hongo_general",
+      "split": "test",
+      "n": 106
+    },
+    {
+      "tarea": "agentes",
+      "clase": "hongo_general",
+      "split": "train",
+      "n": 515
+    },
+    {
+      "tarea": "agentes",
+      "clase": "hongo_general",
+      "split": "val",
+      "n": 112
+    },
+    {
+      "tarea": "agentes",
+      "clase": "nematodo_general",
+      "split": "test",
+      "n": 10
+    },
+    {
+      "tarea": "agentes",
+      "clase": "nematodo_general",
+      "split": "train",
+      "n": 45
+    },
+    {
+      "tarea": "agentes",
+      "clase": "nematodo_general",
+      "split": "val",
+      "n": 12
+    },
+    {
+      "tarea": "agentes",
+      "clase": "plaga_general",
+      "split": "test",
+      "n": 92
+    },
+    {
+      "tarea": "agentes",
+      "clase": "plaga_general",
+      "split": "train",
+      "n": 414
+    },
+    {
+      "tarea": "agentes",
+      "clase": "plaga_general",
+      "split": "val",
+      "n": 89
+    },
+    {
+      "tarea": "agentes",
+      "clase": "sana",
+      "split": "test",
+      "n": 30
+    },
+    {
+      "tarea": "agentes",
+      "clase": "sana",
+      "split": "train",
+      "n": 141
+    },
+    {
+      "tarea": "agentes",
+      "clase": "sana",
+      "split": "val",
+      "n": 28
+    },
+    {
+      "tarea": "agentes",
+      "clase": "virus_general",
+      "split": "test",
+      "n": 79
+    },
+    {
+      "tarea": "agentes",
+      "clase": "virus_general",
+      "split": "train",
+      "n": 366
+    },
+    {
+      "tarea": "agentes",
+      "clase": "virus_general",
+      "split": "val",
+      "n": 77
+    },
+    {
+      "tarea": "hojas",
+      "clase": "sana",
+      "split": "test",
+      "n": 24
+    },
+    {
+      "tarea": "hojas",
+      "clase": "sana",
+      "split": "train",
+      "n": 104
+    },
+    {
+      "tarea": "hojas",
+      "clase": "sana",
+      "split": "val",
+      "n": 24
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_tardio",
+      "split": "test",
+      "n": 159
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_tardio",
+      "split": "train",
+      "n": 704
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_tardio",
+      "split": "val",
+      "n": 137
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_temprano",
+      "split": "test",
+      "n": 131
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_temprano",
+      "split": "train",
+      "n": 705
+    },
+    {
+      "tarea": "hojas",
+      "clase": "tizon_temprano",
+      "split": "val",
+      "n": 164
+    }
+  ],
+  "sha256_manifiesto": "33ee99f87b33452ac86dc013fc3f4c98c5b70ee66f803f596cf73666e68d58f6"
+}
