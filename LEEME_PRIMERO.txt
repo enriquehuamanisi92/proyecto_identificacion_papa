@@ -1,0 +1,9 @@
+1. Descomprime el ZIP completo.
+2. Abre la carpeta ViT_Papa_VSCode en Visual Studio Code.
+3. Ejecuta INSTALAR_WINDOWS.cmd.
+4. Abre ViT_Papa_VSCode.ipynb y selecciona el kernel .venv.
+5. Ejecuta las celdas en orden. Se descargan y visualizan las fotos públicas.
+6. Revisa duplicados y cambia AUDITORIA_REVISADA a True cuando corresponda.
+7. Continúa con CVAE y ViT; los resultados se guardan localmente.
+
+Necesitas Internet y espacio en disco. El ZIP no incluye fotografías de campo propio, imágenes sintéticas previamente entrenadas ni métricas nuevas.

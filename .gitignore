@@ -1,0 +1,41 @@
+﻿# Entornos y archivos temporales de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Configuracion local de VS Code
+.vscode/
+
+# Fotos de datasets o datos de campo
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.JPG
+*.JPEG
+*.PNG
+*.WEBP
+
+# Datasets descargados y registros generados
+/datos/publicos/agml/
+/datos/publicos/kaggle/
+/datos/publicos/registro*.csv
+/datos/publicos/registro*.bak
+/datos/sinteticos/
+
+# Pesos de modelos
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Particiones generadas con rutas locales
+/particiones/
+
+# CSV generados con rutas locales o predicciones completas
+/resultados/*/train.csv
+/resultados/*/val.csv
+/resultados/*/test.csv
+/resultados/*/predicciones.csv

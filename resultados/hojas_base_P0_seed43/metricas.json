@@ -1,0 +1,28 @@
+{
+  "tarea": "hojas",
+  "scope": "base",
+  "experimento": "P0",
+  "seed": 43,
+  "epochs": 4,
+  "batch": 4,
+  "lr": 2e-05,
+  "n_real": 1513,
+  "n_sintetico": 0,
+  "n_val": 325,
+  "n_test": 314,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "precision_macro": 1.0,
+  "recall_macro": 1.0,
+  "f1_macro": 1.0,
+  "mejor_val_f1": 1.0,
+  "segundos": 141.59152913093567,
+  "manifest_sha256": "33ee99f87b33452ac86dc013fc3f4c98c5b70ee66f803f596cf73666e68d58f6",
+  "test_sha256": "8e908d07bb8c3172d666da2829c79476f235e27de0c775c04d57597e0965152f",
+  "checkpoint": "google/vit-base-patch16-224-in21k",
+  "clases": [
+    "tizon_temprano",
+    "tizon_tardio",
+    "sana"
+  ]
+}

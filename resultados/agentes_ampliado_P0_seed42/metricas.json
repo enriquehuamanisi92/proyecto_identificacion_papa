@@ -1,0 +1,32 @@
+{
+  "tarea": "agentes",
+  "scope": "ampliado",
+  "experimento": "P0",
+  "seed": 42,
+  "epochs": 4,
+  "batch": 4,
+  "lr": 2e-05,
+  "n_real": 2086,
+  "n_sintetico": 0,
+  "n_val": 446,
+  "n_test": 458,
+  "accuracy": 0.8777292576419214,
+  "balanced_accuracy": 0.8801368570030222,
+  "precision_macro": 0.8665631469979297,
+  "recall_macro": 0.8801368570030222,
+  "f1_macro": 0.8702794957725596,
+  "mejor_val_f1": 0.8457049562205309,
+  "segundos": 1065.5014774799347,
+  "manifest_sha256": "33ee99f87b33452ac86dc013fc3f4c98c5b70ee66f803f596cf73666e68d58f6",
+  "test_sha256": "cc2c5ee7e65b15902c610e20ce3b9f0ee158a92efc810d5ec5176571a9d9c602",
+  "checkpoint": "google/vit-base-patch16-224-in21k",
+  "clases": [
+    "sana",
+    "bacteria_general",
+    "hongo_general",
+    "fitofthora_general",
+    "virus_general",
+    "nematodo_general",
+    "plaga_general"
+  ]
+}

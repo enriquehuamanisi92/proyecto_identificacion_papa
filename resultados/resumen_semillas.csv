@@ -1,0 +1,3 @@
+tarea,scope,experimento,manifest_sha256,test_sha256,epochs,batch,lr,checkpoint,n,accuracy_media,f1_media,f1_sd
+agentes,ampliado,P0,33ee99f87b33452ac86dc013fc3f4c98c5b70ee66f803f596cf73666e68d58f6,cc2c5ee7e65b15902c610e20ce3b9f0ee158a92efc810d5ec5176571a9d9c602,4,4,2e-05,google/vit-base-patch16-224-in21k,1,0.8777292576419214,0.8702794957725596,
+hojas,base,P0,33ee99f87b33452ac86dc013fc3f4c98c5b70ee66f803f596cf73666e68d58f6,8e908d07bb8c3172d666da2829c79476f235e27de0c775c04d57597e0965152f,4,4,2e-05,google/vit-base-patch16-224-in21k,3,1.0,1.0,0.0

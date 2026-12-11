@@ -1,0 +1,14 @@
+# Python 3.11 o 3.12 recomendado; entorno virtual exclusivo
+# Para GPU NVIDIA, instalar PyTorch CUDA segun https://pytorch.org/get-started/locally/
+torch>=2.6,<3
+transformers>=4.48,<5
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.3,<2
+Pillow>=10,<13
+matplotlib>=3.7,<4
+kagglehub>=0.3,<1
+datasets>=3.0,<5
+ipykernel>=6.29,<8
+nbformat>=5.10,<6
+tqdm>=4.66,<5
